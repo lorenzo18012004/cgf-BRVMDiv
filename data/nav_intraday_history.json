@@ -14044,5 +14044,17 @@
       "aum_mfcfa": 2210.9,
       "n_prices": 30
     }
+  ],
+  "2026-12-03": [
+    {
+      "time": "11:54",
+      "vl": 89026.0,
+      "nav_indice": 237.716,
+      "perf_since_launch": -10.974,
+      "change_1d_pct": 3.8655,
+      "change_day_pct": 0.0,
+      "aum_mfcfa": 2225.6,
+      "n_prices": 30
+    }
   ]
 }
