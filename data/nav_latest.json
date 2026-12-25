@@ -1,13 +1,13 @@
 {
   "etf_name": "CGF ETF Dividende BRVM",
-  "calc_date": "2026-12-24",
+  "calc_date": "2026-12-25",
   "launched": true,
-  "nav_indice": 232.0179,
-  "vl_par_part_fcfa": 86892.0,
-  "aum_mfcfa": 2172.3,
+  "nav_indice": 232.0121,
+  "vl_par_part_fcfa": 86890.0,
+  "aum_mfcfa": 2172.2,
   "n_parts": 25000,
-  "perf_since_launch": -13.108,
-  "change_day_pct": 0.3961,
+  "perf_since_launch": -13.1102,
+  "change_day_pct": -0.0001,
   "last_rebal_date": "2026-07-29",
   "nav_live_series": [
     [
@@ -405,9 +405,13 @@
     [
       "2026-12-24",
       86892.0
+    ],
+    [
+      "2026-12-25",
+      86890.0
     ]
   ],
-  "nav_indice_reference": 240.1944,
+  "nav_indice_reference": 240.1942,
   "nav_series": [
     [
       "2023-07-03",
@@ -3611,7 +3615,7 @@
       "dernier_prix": 7490.0,
       "prix_rebal": 5900.0,
       "capped": false,
-      "last_price_date": "2026-12-24",
+      "last_price_date": "2026-12-25",
       "pv_mfcfa": 179.2,
       "prix_stale": false,
       "force_otc": false
@@ -3625,7 +3629,7 @@
       "dernier_prix": 11000.0,
       "prix_rebal": 9395.0,
       "capped": false,
-      "last_price_date": "2026-12-24",
+      "last_price_date": "2026-12-25",
       "pv_mfcfa": 156.5,
       "prix_stale": false,
       "force_otc": false
@@ -3639,7 +3643,7 @@
       "dernier_prix": 4500.0,
       "prix_rebal": 4190.0,
       "capped": false,
-      "last_price_date": "2026-12-24",
+      "last_price_date": "2026-12-25",
       "pv_mfcfa": 123.7,
       "prix_stale": false,
       "force_otc": false
@@ -3653,7 +3657,7 @@
       "dernier_prix": 8100.0,
       "prix_rebal": 9025.0,
       "capped": false,
-      "last_price_date": "2026-12-24",
+      "last_price_date": "2026-12-25",
       "pv_mfcfa": 125.5,
       "prix_stale": false,
       "force_otc": false
@@ -3667,7 +3671,7 @@
       "dernier_prix": 1380.0,
       "prix_rebal": 2000.0,
       "capped": false,
-      "last_price_date": "2026-12-24",
+      "last_price_date": "2026-12-25",
       "pv_mfcfa": 87.3,
       "prix_stale": false,
       "force_otc": false
@@ -3681,7 +3685,7 @@
       "dernier_prix": 7205.0,
       "prix_rebal": 9015.0,
       "capped": false,
-      "last_price_date": "2026-12-24",
+      "last_price_date": "2026-12-25",
       "pv_mfcfa": 91.2,
       "prix_stale": false,
       "force_otc": false
@@ -3695,7 +3699,7 @@
       "dernier_prix": 5300.0,
       "prix_rebal": 4970.0,
       "capped": false,
-      "last_price_date": "2026-12-24",
+      "last_price_date": "2026-12-25",
       "pv_mfcfa": 96.1,
       "prix_stale": false,
       "force_otc": false
@@ -3709,7 +3713,7 @@
       "dernier_prix": 7880.0,
       "prix_rebal": 7440.0,
       "capped": false,
-      "last_price_date": "2026-12-24",
+      "last_price_date": "2026-12-25",
       "pv_mfcfa": 90.6,
       "prix_stale": false,
       "force_otc": false
@@ -3723,7 +3727,7 @@
       "dernier_prix": 7550.0,
       "prix_rebal": 8730.0,
       "capped": false,
-      "last_price_date": "2026-12-24",
+      "last_price_date": "2026-12-25",
       "pv_mfcfa": 67.7,
       "prix_stale": false,
       "force_otc": false
@@ -3737,7 +3741,7 @@
       "dernier_prix": 2790.0,
       "prix_rebal": 2800.0,
       "capped": false,
-      "last_price_date": "2026-12-24",
+      "last_price_date": "2026-12-25",
       "pv_mfcfa": 77.6,
       "prix_stale": false,
       "force_otc": false
@@ -3751,7 +3755,7 @@
       "dernier_prix": 20000.0,
       "prix_rebal": 24450.0,
       "capped": false,
-      "last_price_date": "2026-12-24",
+      "last_price_date": "2026-12-25",
       "pv_mfcfa": 67.3,
       "prix_stale": false,
       "force_otc": false
@@ -3765,7 +3769,7 @@
       "dernier_prix": 8000.0,
       "prix_rebal": 8395.0,
       "capped": false,
-      "last_price_date": "2026-12-24",
+      "last_price_date": "2026-12-25",
       "pv_mfcfa": 70.8,
       "prix_stale": false,
       "force_otc": false
@@ -3779,7 +3783,7 @@
       "dernier_prix": 16000.0,
       "prix_rebal": 19995.0,
       "capped": false,
-      "last_price_date": "2026-12-24",
+      "last_price_date": "2026-12-25",
       "pv_mfcfa": 49.3,
       "prix_stale": false,
       "force_otc": false
@@ -3793,7 +3797,7 @@
       "dernier_prix": 13700.0,
       "prix_rebal": 16250.0,
       "capped": false,
-      "last_price_date": "2026-12-24",
+      "last_price_date": "2026-12-25",
       "pv_mfcfa": 60.8,
       "prix_stale": false,
       "force_otc": false
@@ -3807,7 +3811,7 @@
       "dernier_prix": 4000.0,
       "prix_rebal": 29300.0,
       "capped": false,
-      "last_price_date": "2026-12-24",
+      "last_price_date": "2026-12-25",
       "pv_mfcfa": 9.2,
       "prix_stale": false,
       "force_otc": false
@@ -3821,7 +3825,7 @@
       "dernier_prix": 11485.0,
       "prix_rebal": 15990.0,
       "capped": false,
-      "last_price_date": "2026-12-24",
+      "last_price_date": "2026-12-25",
       "pv_mfcfa": 48.5,
       "prix_stale": false,
       "force_otc": false
@@ -3835,7 +3839,7 @@
       "dernier_prix": 3400.0,
       "prix_rebal": 4000.0,
       "capped": false,
-      "last_price_date": "2026-12-24",
+      "last_price_date": "2026-12-25",
       "pv_mfcfa": 62.0,
       "prix_stale": false,
       "force_otc": false
@@ -3849,7 +3853,7 @@
       "dernier_prix": 4185.0,
       "prix_rebal": 5300.0,
       "capped": false,
-      "last_price_date": "2026-12-24",
+      "last_price_date": "2026-12-25",
       "pv_mfcfa": 51.6,
       "prix_stale": false,
       "force_otc": false
@@ -3863,7 +3867,7 @@
       "dernier_prix": 2945.0,
       "prix_rebal": 2950.0,
       "capped": false,
-      "last_price_date": "2026-12-24",
+      "last_price_date": "2026-12-25",
       "pv_mfcfa": 64.8,
       "prix_stale": false,
       "force_otc": false
@@ -3877,7 +3881,7 @@
       "dernier_prix": 11000.0,
       "prix_rebal": 12100.0,
       "capped": false,
-      "last_price_date": "2026-12-24",
+      "last_price_date": "2026-12-25",
       "pv_mfcfa": 60.4,
       "prix_stale": false,
       "force_otc": false
@@ -3891,7 +3895,7 @@
       "dernier_prix": 1600.0,
       "prix_rebal": 2275.0,
       "capped": false,
-      "last_price_date": "2026-12-24",
+      "last_price_date": "2026-12-25",
       "pv_mfcfa": 44.5,
       "prix_stale": false,
       "force_otc": false
@@ -3905,7 +3909,7 @@
       "dernier_prix": 25000.0,
       "prix_rebal": 24000.0,
       "capped": false,
-      "last_price_date": "2026-12-24",
+      "last_price_date": "2026-12-25",
       "pv_mfcfa": 58.0,
       "prix_stale": false,
       "force_otc": false
@@ -3919,7 +3923,7 @@
       "dernier_prix": 35350.0,
       "prix_rebal": 39000.0,
       "capped": false,
-      "last_price_date": "2026-12-24",
+      "last_price_date": "2026-12-25",
       "pv_mfcfa": 58.2,
       "prix_stale": false,
       "force_otc": false
@@ -3933,7 +3937,7 @@
       "dernier_prix": 2800.0,
       "prix_rebal": 3285.0,
       "capped": false,
-      "last_price_date": "2026-12-24",
+      "last_price_date": "2026-12-25",
       "pv_mfcfa": 56.0,
       "prix_stale": false,
       "force_otc": false
@@ -3947,7 +3951,7 @@
       "dernier_prix": 3405.0,
       "prix_rebal": 4600.0,
       "capped": false,
-      "last_price_date": "2026-12-24",
+      "last_price_date": "2026-12-25",
       "pv_mfcfa": 45.8,
       "prix_stale": false,
       "force_otc": false
@@ -3961,7 +3965,7 @@
       "dernier_prix": 2495.0,
       "prix_rebal": 4190.0,
       "capped": false,
-      "last_price_date": "2026-12-24",
+      "last_price_date": "2026-12-25",
       "pv_mfcfa": 40.8,
       "prix_stale": false,
       "force_otc": false
@@ -3975,7 +3979,7 @@
       "dernier_prix": 2400.0,
       "prix_rebal": 2400.0,
       "capped": false,
-      "last_price_date": "2026-12-24",
+      "last_price_date": "2026-12-25",
       "pv_mfcfa": 53.7,
       "prix_stale": false,
       "force_otc": false
@@ -3989,7 +3993,7 @@
       "dernier_prix": 17000.0,
       "prix_rebal": 17540.0,
       "capped": false,
-      "last_price_date": "2026-12-24",
+      "last_price_date": "2026-12-25",
       "pv_mfcfa": 61.0,
       "prix_stale": false,
       "force_otc": false
@@ -4003,7 +4007,7 @@
       "dernier_prix": 20000.0,
       "prix_rebal": 16700.0,
       "capped": false,
-      "last_price_date": "2026-12-24",
+      "last_price_date": "2026-12-25",
       "pv_mfcfa": 67.0,
       "prix_stale": false,
       "force_otc": false
@@ -4017,7 +4021,7 @@
       "dernier_prix": 1850.0,
       "prix_rebal": 2190.0,
       "capped": false,
-      "last_price_date": "2026-12-24",
+      "last_price_date": "2026-12-25",
       "pv_mfcfa": 47.2,
       "prix_stale": false,
       "force_otc": false
